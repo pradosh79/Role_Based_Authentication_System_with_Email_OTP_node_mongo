@@ -1,0 +1,117 @@
+{
+	"info": {
+		"_postman_id": "3cb02891-2682-4cca-9d24-0605fd48a48d",
+		"name": "Port4009",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12396403"
+	},
+	"item": [
+		{
+			"name": "http://localhost:4009/api/",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:4009/api/",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4009",
+					"path": [
+						"api",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4009/api/register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Pradosh\",\r\n    \"email\":\"pcm79@yopmail.com\",\r\n    \"password\":\"123456\",\r\n    \"phone\":1236547890\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4009/api/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4009",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4009/api/verify-email",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\":\"pcm79@yopmail.com\",\r\n    \"otp\":\"839650\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4009/api/verify-email",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4009",
+					"path": [
+						"api",
+						"verify-email"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:4009/api/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\":\"pcm79@yopmail.com\",\r\n    \"password\":\"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:4009/api/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "4009",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
